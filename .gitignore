@@ -1,0 +1,8 @@
+.venv311/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+saved_models/image_only_cnn.h5
+
+saved_models/multimodal_model.keras
